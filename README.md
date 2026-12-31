@@ -1,5 +1,6 @@
 <!-- ====================================================== -->
 <!--              ALI AKBAR - GITHUB PROFILE               -->
+<!-- MIDNIGHT PHANTOM: cinematic dark gradients, frosted-glass-inspired panels, blue/red glow -->
 <!--           PREMIUM ANIMATED README DESIGN              -->
 <!-- ====================================================== -->
 
@@ -7,48 +8,50 @@
 
 <!-- ANIMATED HERO HEADER -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101D35,25:351D32,55:702536,80:8B1932,100:C49A4A&height=260&section=header&text=ALI%20AKBAR&fontSize=75&fontColor=E5C477&fontAlignY=38&animation=fadeIn&desc=DESIGN%20%7C%20DEVELOP%20%7C%20INNOVATE&descSize=18&descAlignY=58" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050914,20:101B32,42:243B60,62:101B32,82:E63946,100:64B5F6&height=260&section=header&text=ALI%20AKBAR&fontSize=75&fontColor=DCEBFF&fontAlignY=38&animation=fadeIn&desc=DESIGN%20%7C%20DEVELOP%20%7C%20INNOVATE&descSize=18&descAlignY=58" width="100%"/>
 
 <!-- MAIN TYPING ANIMATION -->
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=25&duration=1800&pause=600&color=E5C477&center=true&vCenter=true&repeat=true&width=950&height=55&lines=AI+ENGINEER;FULL-STACK+DEVELOPER;FRONTEND+ENGINEER;BACKEND+DEVELOPER;MOBILE+APP+DEVELOPER;SOFTWARE+ENGINEER;AUTOMATION+DEVELOPER" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=25&duration=1800&pause=600&color=64B5F6&center=true&vCenter=true&repeat=true&width=950&height=55&background=050914&lines=AI+ENGINEER;FULL-STACK+DEVELOPER;FRONTEND+ENGINEER;BACKEND+DEVELOPER;MOBILE+APP+DEVELOPER;SOFTWARE+ENGINEER;AUTOMATION+DEVELOPER" width="100%"/>
 
 <!-- SECONDARY TYPING ANIMATION -->
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2500&pause=900&color=FFFFFF&center=true&vCenter=true&repeat=true&width=850&height=40&lines=Building+Intelligent+Digital+Experiences;Turning+Ideas+Into+Powerful+Applications;Code+With+Purpose.+Create+With+Passion.;Always+Learning.+Always+Building." width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2500&pause=900&color=FFFFFF&center=true&vCenter=true&repeat=true&width=850&height=40&background=050914&lines=Building+Intelligent+Digital+Experiences;Turning+Ideas+Into+Powerful+Applications;Code+With+Purpose.+Create+With+Passion.;Always+Learning.+Always+Building." width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=13&duration=1600&pause=450&color=E63946&center=true&vCenter=true&repeat=true&width=850&height=30&background=050914&lines=DESIGN+WITH+INTENT;BUILD+WITH+PRECISION;INNOVATE+WITHOUT+LIMITS" width="100%"/>
 
 <br/>
 
 <!-- PROFESSIONAL BADGES -->
 
-<img src="https://img.shields.io/badge/◈_AI_ENGINEERING-182744?style=for-the-badge&logo=openai&logoColor=E5C477"/>
-<img src="https://img.shields.io/badge/◈_FULL_STACK-581C2D?style=for-the-badge&logo=stackoverflow&logoColor=FFFFFF"/>
-<img src="https://img.shields.io/badge/◈_APP_DEVELOPMENT-40321E?style=for-the-badge&logo=flutter&logoColor=E5C477"/>
+<img src="https://img.shields.io/badge/◈_AI_ENGINEERING-101B32?style=for-the-badge&logo=openai&logoColor=64B5F6"/>
+<img src="https://img.shields.io/badge/◈_FULL_STACK-E63946?style=for-the-badge&logo=stackoverflow&logoColor=050914"/>
+<img src="https://img.shields.io/badge/◈_APP_DEVELOPMENT-050914?style=for-the-badge&logo=flutter&logoColor=64B5F6"/>
 
 <br/><br/>
 
 <!-- SOCIAL LINKS -->
 
-<a href="https://aliakbar-folio.netlify.app">
-<img src="https://img.shields.io/badge/EXPLORE_PORTFOLIO-C49A4A?style=for-the-badge&logo=netlify&logoColor=101D35"/>
+<a href="https://aliakbar-folio.netlify.app" target="_blank" rel="noopener noreferrer">
+<img src="https://img.shields.io/badge/EXPLORE_PORTFOLIO-64B5F6?style=for-the-badge&logo=netlify&logoColor=101B32"/>
 </a>
-<a href="https://github.com/1MALIAKBAR">
-<img src="https://img.shields.io/badge/GITHUB-182744?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
+<a href="https://github.com/1MALIAKBAR" target="_blank" rel="noopener noreferrer">
+<img src="https://img.shields.io/badge/GITHUB-101B32?style=for-the-badge&logo=github&logoColor=DCEBFF"/>
 </a>
-<a href="mailto:imaliakbar.iaa@gmail.com">
-<img src="https://img.shields.io/badge/LET'S_CONNECT-8B1932?style=for-the-badge&logo=gmail&logoColor=FFFFFF"/>
+<a href="mailto:imaliakbar.iaa@gmail.com" target="_blank" rel="noopener noreferrer">
+<img src="https://img.shields.io/badge/LET'S_CONNECT-E63946?style=for-the-badge&logo=gmail&logoColor=050914"/>
 </a>
-<a href="https://www.youtube.com/@iaa.imaliakbar">
-<img src="https://img.shields.io/badge/YOUTUBE-8B1932?style=for-the-badge&logo=youtube&logoColor=FFFFFF"/>
+<a href="https://www.youtube.com/@iaa.imaliakbar" target="_blank" rel="noopener noreferrer">
+<img src="https://img.shields.io/badge/YOUTUBE-E63946?style=for-the-badge&logo=youtube&logoColor=050914"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=1MALIAKBAR&label=PROFILE+VISITORS&color=C49A4A&style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=1MALIAKBAR&label=PROFILE+VISITORS&color=64B5F6&style=for-the-badge"/>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101D35,45:351D32,75:702536,100:C49A4A&height=3" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050914,35:101B32,65:243B60,85:E63946,100:64B5F6&animation=fadeIn&height=3" width="100%"/>
 
 </div>
 
@@ -58,11 +61,11 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=23&duration=2500&pause=900&color=E5C477&center=true&vCenter=true&repeat=true&width=750&height=50&lines=01+%2F+ABOUT+ME;BEHIND+THE+CODE;TURNING+IDEAS+INTO+REALITY" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=23&duration=2500&pause=900&color=64B5F6&center=true&vCenter=true&repeat=true&width=750&height=50&background=050914&lines=01+%2F+ABOUT+ME;BEHIND+THE+CODE;TURNING+IDEAS+INTO+REALITY" />
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101D35,50:702536,100:C49A4A&height=2" width="85%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050914,35:101B32,65:243B60,85:E63946,100:64B5F6&animation=fadeIn&height=2" width="85%"/>
 
 <br/>
 
@@ -70,7 +73,7 @@
 
 ### AI DEVELOPER & FULL-STACK SOFTWARE ENGINEER
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2500&pause=1000&color=C49A4A&center=true&vCenter=true&repeat=true&width=750&height=35&lines=Building+Intelligent+Digital+Experiences;Engineering+Modern+Software+Solutions;Creating+Technology+That+Makes+An+Impact" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2500&pause=1000&color=64B5F6&center=true&vCenter=true&repeat=true&width=750&height=35&background=050914&lines=Building+Intelligent+Digital+Experiences;Engineering+Modern+Software+Solutions;Creating+Technology+That+Makes+An+Impact" />
 
 </div>
 
@@ -135,13 +138,13 @@ Exploring emerging technologies, experimenting with ideas and continuously impro
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&duration=2400&pause=800&color=E5C477&center=true&vCenter=true&repeat=true&width=800&height=35&lines=THINK+CREATIVELY.+BUILD+INTELLIGENTLY.;CODE+WITH+PURPOSE.+INNOVATE+WITHOUT+LIMITS.;PASSION+IN+EVERY+PIXEL.+PRECISION+IN+EVERY+LINE." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&duration=2400&pause=800&color=64B5F6&center=true&vCenter=true&repeat=true&width=800&height=35&background=050914&lines=THINK+CREATIVELY.+BUILD+INTELLIGENTLY.;CODE+WITH+PURPOSE.+INNOVATE+WITHOUT+LIMITS.;PASSION+IN+EVERY+PIXEL.+PRECISION+IN+EVERY+LINE." />
 
 </div>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101D35,50:702536,100:C49A4A&height=3" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050914,35:101B32,65:243B60,85:E63946,100:64B5F6&animation=fadeIn&height=3" width="100%"/>
 
 <!-- ====================================================== -->
 <!--                TECHNOLOGY ARSENAL                      -->
@@ -149,22 +152,24 @@ Exploring emerging technologies, experimenting with ideas and continuously impro
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=23&duration=2500&pause=900&color=E5C477&center=true&vCenter=true&repeat=true&width=750&height=50&lines=02+%2F+TECHNOLOGY+ARSENAL;TOOLS+OF+THE+TRADE;POWERED+BY+TECHNOLOGY"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=23&duration=2500&pause=900&color=64B5F6&center=true&vCenter=true&repeat=true&width=750&height=50&background=050914&lines=02+%2F+TECHNOLOGY+ARSENAL;TOOLS+OF+THE+TRADE;POWERED+BY+TECHNOLOGY"/>
 
 </div>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=13&duration=1700&pause=500&color=64B5F6&center=true&vCenter=true&repeat=true&width=800&height=30&background=050914&lines=LANGUAGES+IN+MOTION;TOOLS+FOR+THE+FUTURE;ENGINEERING+BEYOND+LIMITS" width="100%"/>
 
 ### ⚡ Programming Languages
 
 <div align="center">
 
-<a href="https://python.org"><img src="https://img.shields.io/badge/Python-172944?style=for-the-badge&logo=python&logoColor=FFD66B"/></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-172944?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/></a>
-<a href="https://typescriptlang.org"><img src="https://img.shields.io/badge/TypeScript-172944?style=for-the-badge&logo=typescript&logoColor=70B8FF"/></a>
-<a href="https://php.net"><img src="https://img.shields.io/badge/PHP-172944?style=for-the-badge&logo=php&logoColor=B8B8FF"/></a>
-<a href="https://learn.microsoft.com/en-us/dotnet/csharp/"><img src="https://img.shields.io/badge/C%23-172944?style=for-the-badge&logo=csharp&logoColor=C7A1FF"/></a>
-<a href="https://isocpp.org/"><img src="https://img.shields.io/badge/C%2B%2B-172944?style=for-the-badge&logo=cplusplus&logoColor=83C7FF"/></a>
-<a href="https://dart.dev"><img src="https://img.shields.io/badge/Dart-172944?style=for-the-badge&logo=dart&logoColor=55CFFF"/></a>
-<a href="https://learn.microsoft.com/en-us/powershell/"><img src="https://img.shields.io/badge/PowerShell-172944?style=for-the-badge&logo=powershell&logoColor=72A9FF"/></a>
+<a href="https://python.org" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Python-101B32?style=for-the-badge&logo=python&logoColor=64B5F6"/></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/JavaScript-101B32?style=for-the-badge&logo=javascript&logoColor=DCEBFF"/></a>
+<a href="https://typescriptlang.org" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/TypeScript-101B32?style=for-the-badge&logo=typescript&logoColor=64B5F6"/></a>
+<a href="https://php.net" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/PHP-101B32?style=for-the-badge&logo=php&logoColor=64B5F6"/></a>
+<a href="https://learn.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/C%23-101B32?style=for-the-badge&logo=csharp&logoColor=64B5F6"/></a>
+<a href="https://isocpp.org/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/C%2B%2B-101B32?style=for-the-badge&logo=cplusplus&logoColor=64B5F6"/></a>
+<a href="https://dart.dev" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Dart-101B32?style=for-the-badge&logo=dart&logoColor=64B5F6"/></a>
+<a href="https://learn.microsoft.com/en-us/powershell/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/PowerShell-101B32?style=for-the-badge&logo=powershell&logoColor=64B5F6"/></a>
 
 </div>
 
@@ -172,18 +177,18 @@ Exploring emerging technologies, experimenting with ideas and continuously impro
 
 <div align="center">
 
-<a href="https://react.dev"><img src="https://img.shields.io/badge/React-172944?style=for-the-badge&logo=react&logoColor=61DAFB"/></a>
-<a href="https://angular.dev"><img src="https://img.shields.io/badge/Angular-172944?style=for-the-badge&logo=angular&logoColor=FF647C"/></a>
-<a href="https://nextjs.org/docs"><img src="https://img.shields.io/badge/Next.js-172944?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF"/></a>
-<a href="https://threejs.org/docs/"><img src="https://img.shields.io/badge/Three.js-172944?style=for-the-badge&logo=threedotjs&logoColor=FFFFFF"/></a>
-<a href="https://animejs.com/documentation/"><img src="https://img.shields.io/badge/Anime.js-172944?style=for-the-badge&logo=javascript&logoColor=E5C477"/></a>
-<a href="https://alpinejs.dev/"><img src="https://img.shields.io/badge/Alpine.js-172944?style=for-the-badge&logo=alpinedotjs&logoColor=9DD8E7"/></a>
-<a href="https://tailwindcss.com/docs"><img src="https://img.shields.io/badge/Tailwind-172944?style=for-the-badge&logo=tailwindcss&logoColor=38DDF8"/></a>
-<a href="https://getbootstrap.com/docs/"><img src="https://img.shields.io/badge/Bootstrap-172944?style=for-the-badge&logo=bootstrap&logoColor=C5A3FF"/></a>
-<a href="https://mui.com/material-ui/"><img src="https://img.shields.io/badge/Material_UI-172944?style=for-the-badge&logo=mui&logoColor=58A9FF"/></a>
-<a href="https://picocss.com/docs/"><img src="https://img.shields.io/badge/Pico_CSS-172944?style=for-the-badge&logo=css3&logoColor=E5C477"/></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML5-172944?style=for-the-badge&logo=html5&logoColor=FF805C"/></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS3-172944?style=for-the-badge&logo=css3&logoColor=66BFFF"/></a>
+<a href="https://react.dev" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/React-101B32?style=for-the-badge&logo=react&logoColor=64B5F6"/></a>
+<a href="https://angular.dev" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Angular-101B32?style=for-the-badge&logo=angular&logoColor=E63946"/></a>
+<a href="https://nextjs.org/docs" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Next.js-101B32?style=for-the-badge&logo=nextdotjs&logoColor=DCEBFF"/></a>
+<a href="https://threejs.org/docs/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Three.js-101B32?style=for-the-badge&logo=threedotjs&logoColor=DCEBFF"/></a>
+<a href="https://animejs.com/documentation/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Anime.js-101B32?style=for-the-badge&logo=javascript&logoColor=64B5F6"/></a>
+<a href="https://alpinejs.dev/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Alpine.js-101B32?style=for-the-badge&logo=alpinedotjs&logoColor=64B5F6"/></a>
+<a href="https://tailwindcss.com/docs" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Tailwind-101B32?style=for-the-badge&logo=tailwindcss&logoColor=64B5F6"/></a>
+<a href="https://getbootstrap.com/docs/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Bootstrap-101B32?style=for-the-badge&logo=bootstrap&logoColor=64B5F6"/></a>
+<a href="https://mui.com/material-ui/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Material_UI-101B32?style=for-the-badge&logo=mui&logoColor=64B5F6"/></a>
+<a href="https://picocss.com/docs/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Pico_CSS-101B32?style=for-the-badge&logo=css3&logoColor=64B5F6"/></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/HTML5-101B32?style=for-the-badge&logo=html5&logoColor=E63946"/></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/CSS3-101B32?style=for-the-badge&logo=css3&logoColor=64B5F6"/></a>
 
 </div>
 
@@ -191,13 +196,13 @@ Exploring emerging technologies, experimenting with ideas and continuously impro
 
 <div align="center">
 
-<a href="https://nodejs.org/docs/latest/api/"><img src="https://img.shields.io/badge/Node.js-172944?style=for-the-badge&logo=nodedotjs&logoColor=8BD17C"/></a>
-<a href="https://expressjs.com/"><img src="https://img.shields.io/badge/Express-172944?style=for-the-badge&logo=express&logoColor=FFFFFF"/></a>
-<a href="https://laravel.com/docs"><img src="https://img.shields.io/badge/Laravel-172944?style=for-the-badge&logo=laravel&logoColor=FF6B6B"/></a>
-<a href="https://docs.djangoproject.com/"><img src="https://img.shields.io/badge/Django-172944?style=for-the-badge&logo=django&logoColor=67D6A2"/></a>
-<a href="https://flask.palletsprojects.com/"><img src="https://img.shields.io/badge/Flask-172944?style=for-the-badge&logo=flask&logoColor=FFFFFF"/></a>
-<a href="https://fastapi.tiangolo.com/"><img src="https://img.shields.io/badge/FastAPI-172944?style=for-the-badge&logo=fastapi&logoColor=40D5BE"/></a>
-<a href="https://dotnet.microsoft.com/"><img src="https://img.shields.io/badge/.NET-172944?style=for-the-badge&logo=dotnet&logoColor=C4A1FF"/></a>
+<a href="https://nodejs.org/docs/latest/api/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Node.js-101B32?style=for-the-badge&logo=nodedotjs&logoColor=64B5F6"/></a>
+<a href="https://expressjs.com/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Express-101B32?style=for-the-badge&logo=express&logoColor=DCEBFF"/></a>
+<a href="https://laravel.com/docs" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Laravel-101B32?style=for-the-badge&logo=laravel&logoColor=E63946"/></a>
+<a href="https://docs.djangoproject.com/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Django-101B32?style=for-the-badge&logo=django&logoColor=64B5F6"/></a>
+<a href="https://flask.palletsprojects.com/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Flask-101B32?style=for-the-badge&logo=flask&logoColor=DCEBFF"/></a>
+<a href="https://fastapi.tiangolo.com/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/FastAPI-101B32?style=for-the-badge&logo=fastapi&logoColor=64B5F6"/></a>
+<a href="https://dotnet.microsoft.com/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/.NET-101B32?style=for-the-badge&logo=dotnet&logoColor=64B5F6"/></a>
 
 </div>
 
@@ -205,9 +210,9 @@ Exploring emerging technologies, experimenting with ideas and continuously impro
 
 <div align="center">
 
-<a href="https://flutter.dev/docs"><img src="https://img.shields.io/badge/Flutter-172944?style=for-the-badge&logo=flutter&logoColor=54C5F8"/></a>
-<a href="https://dart.dev/"><img src="https://img.shields.io/badge/Dart-172944?style=for-the-badge&logo=dart&logoColor=55CFFF"/></a>
-<a href="https://reactnative.dev/docs/getting-started"><img src="https://img.shields.io/badge/React_Native-172944?style=for-the-badge&logo=react&logoColor=61DAFB"/></a>
+<a href="https://flutter.dev/docs" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Flutter-101B32?style=for-the-badge&logo=flutter&logoColor=64B5F6"/></a>
+<a href="https://dart.dev/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Dart-101B32?style=for-the-badge&logo=dart&logoColor=64B5F6"/></a>
+<a href="https://reactnative.dev/docs/getting-started" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/React_Native-101B32?style=for-the-badge&logo=react&logoColor=64B5F6"/></a>
 
 </div>
 
@@ -215,14 +220,14 @@ Exploring emerging technologies, experimenting with ideas and continuously impro
 
 <div align="center">
 
-<a href="https://www.mysql.com/"><img src="https://img.shields.io/badge/MySQL-172944?style=for-the-badge&logo=mysql&logoColor=65B9FF"/></a>
-<a href="https://www.postgresql.org/docs/"><img src="https://img.shields.io/badge/PostgreSQL-172944?style=for-the-badge&logo=postgresql&logoColor=78A9FF"/></a>
-<a href="https://www.mongodb.com/docs/"><img src="https://img.shields.io/badge/MongoDB-172944?style=for-the-badge&logo=mongodb&logoColor=72D68A"/></a>
-<a href="https://www.sqlite.org/docs.html"><img src="https://img.shields.io/badge/SQLite-172944?style=for-the-badge&logo=sqlite&logoColor=72BFFF"/></a>
-<a href="https://learn.microsoft.com/en-us/sql/"><img src="https://img.shields.io/badge/SQL_Server-172944?style=for-the-badge&logo=microsoftsqlserver&logoColor=FF7373"/></a>
-<a href="https://mariadb.org/"><img src="https://img.shields.io/badge/MariaDB-172944?style=for-the-badge&logo=mariadb&logoColor=E6A68C"/></a>
-<a href="https://supabase.com/docs"><img src="https://img.shields.io/badge/Supabase-172944?style=for-the-badge&logo=supabase&logoColor=56E5A0"/></a>
-<a href="https://firebase.google.com/docs"><img src="https://img.shields.io/badge/Firebase-172944?style=for-the-badge&logo=firebase&logoColor=FFD45A"/></a>
+<a href="https://www.mysql.com/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/MySQL-101B32?style=for-the-badge&logo=mysql&logoColor=64B5F6"/></a>
+<a href="https://www.postgresql.org/docs/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/PostgreSQL-101B32?style=for-the-badge&logo=postgresql&logoColor=64B5F6"/></a>
+<a href="https://www.mongodb.com/docs/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/MongoDB-101B32?style=for-the-badge&logo=mongodb&logoColor=64B5F6"/></a>
+<a href="https://www.sqlite.org/docs.html" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/SQLite-101B32?style=for-the-badge&logo=sqlite&logoColor=64B5F6"/></a>
+<a href="https://learn.microsoft.com/en-us/sql/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/SQL_Server-101B32?style=for-the-badge&logo=microsoftsqlserver&logoColor=E63946"/></a>
+<a href="https://mariadb.org/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/MariaDB-101B32?style=for-the-badge&logo=mariadb&logoColor=E63946"/></a>
+<a href="https://supabase.com/docs" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Supabase-101B32?style=for-the-badge&logo=supabase&logoColor=64B5F6"/></a>
+<a href="https://firebase.google.com/docs" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Firebase-101B32?style=for-the-badge&logo=firebase&logoColor=64B5F6"/></a>
 
 </div>
 
@@ -230,11 +235,11 @@ Exploring emerging technologies, experimenting with ideas and continuously impro
 
 <div align="center">
 
-<a href="https://platform.openai.com/docs/"><img src="https://img.shields.io/badge/OpenAI_API-172944?style=for-the-badge&logo=openai&logoColor=FFFFFF"/></a>
-<a href="https://pytorch.org/docs/"><img src="https://img.shields.io/badge/PyTorch-172944?style=for-the-badge&logo=pytorch&logoColor=FF8066"/></a>
-<a href="https://pandas.pydata.org/docs/"><img src="https://img.shields.io/badge/Pandas-172944?style=for-the-badge&logo=pandas&logoColor=E5C477"/></a>
-<a href="https://scikit-learn.org/stable/"><img src="https://img.shields.io/badge/Scikit_Learn-172944?style=for-the-badge&logo=scikitlearn&logoColor=FFB85C"/></a>
-<a href="https://scipy.org/"><img src="https://img.shields.io/badge/SciPy-172944?style=for-the-badge&logo=scipy&logoColor=91B7FF"/></a>
+<a href="https://platform.openai.com/docs/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/OpenAI_API-101B32?style=for-the-badge&logo=openai&logoColor=DCEBFF"/></a>
+<a href="https://pytorch.org/docs/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/PyTorch-101B32?style=for-the-badge&logo=pytorch&logoColor=E63946"/></a>
+<a href="https://pandas.pydata.org/docs/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Pandas-101B32?style=for-the-badge&logo=pandas&logoColor=64B5F6"/></a>
+<a href="https://scikit-learn.org/stable/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Scikit_Learn-101B32?style=for-the-badge&logo=scikitlearn&logoColor=64B5F6"/></a>
+<a href="https://scipy.org/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/SciPy-101B32?style=for-the-badge&logo=scipy&logoColor=64B5F6"/></a>
 
 </div>
 
@@ -242,22 +247,22 @@ Exploring emerging technologies, experimenting with ideas and continuously impro
 
 <div align="center">
 
-<a href="https://code.visualstudio.com/docs"><img src="https://img.shields.io/badge/VS_Code-172944?style=for-the-badge&logo=visualstudiocode&logoColor=40BFFF"/></a>
-<a href="https://visualstudio.microsoft.com/"><img src="https://img.shields.io/badge/Visual_Studio-172944?style=for-the-badge&logo=visualstudio&logoColor=C5A0FF"/></a>
-<a href="https://git-scm.com/doc"><img src="https://img.shields.io/badge/Git-172944?style=for-the-badge&logo=git&logoColor=FF805C"/></a>
-<a href="https://github.com/"><img src="https://img.shields.io/badge/GitHub-172944?style=for-the-badge&logo=github&logoColor=FFFFFF"/></a>
-<a href="https://about.gitea.com/"><img src="https://img.shields.io/badge/Gitea-172944?style=for-the-badge&logo=gitea&logoColor=8ACB64"/></a>
-<a href="https://www.docker.com/"><img src="https://img.shields.io/badge/Docker-172944?style=for-the-badge&logo=docker&logoColor=45BFFF"/></a>
-<a href="https://www.postman.com/"><img src="https://img.shields.io/badge/Postman-172944?style=for-the-badge&logo=postman&logoColor=FF9A5A"/></a>
-<a href="https://swagger.io/docs/"><img src="https://img.shields.io/badge/Swagger-172944?style=for-the-badge&logo=swagger&logoColor=9BEB70"/></a>
-<a href="https://ubuntu.com/tutorials"><img src="https://img.shields.io/badge/Ubuntu-172944?style=for-the-badge&logo=ubuntu&logoColor=FF805C"/></a>
-<a href="https://www.kali.org/docs/"><img src="https://img.shields.io/badge/Kali_Linux-172944?style=for-the-badge&logo=kalilinux&logoColor=82BFFF"/></a>
-<a href="https://learn.microsoft.com/en-us/windows/"><img src="https://img.shields.io/badge/Windows-172944?style=for-the-badge&logo=windows11&logoColor=49AFFF"/></a>
-<a href="https://nginx.org/en/docs/"><img src="https://img.shields.io/badge/Nginx-172944?style=for-the-badge&logo=nginx&logoColor=6CD68B"/></a>
-<a href="https://httpd.apache.org/docs/"><img src="https://img.shields.io/badge/Apache-172944?style=for-the-badge&logo=apache&logoColor=FF7373"/></a>
-<a href="https://www.netlify.com/"><img src="https://img.shields.io/badge/Netlify-172944?style=for-the-badge&logo=netlify&logoColor=59DCCB"/></a>
-<a href="https://render.com/docs"><img src="https://img.shields.io/badge/Render-172944?style=for-the-badge&logo=render&logoColor=70E6C2"/></a>
-<a href="https://www.openstack.org/"><img src="https://img.shields.io/badge/OpenStack-172944?style=for-the-badge&logo=openstack&logoColor=FF637F"/></a>
+<a href="https://code.visualstudio.com/docs" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/VS_Code-101B32?style=for-the-badge&logo=visualstudiocode&logoColor=64B5F6"/></a>
+<a href="https://visualstudio.microsoft.com/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Visual_Studio-101B32?style=for-the-badge&logo=visualstudio&logoColor=64B5F6"/></a>
+<a href="https://git-scm.com/doc" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Git-101B32?style=for-the-badge&logo=git&logoColor=E63946"/></a>
+<a href="https://github.com/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GitHub-101B32?style=for-the-badge&logo=github&logoColor=DCEBFF"/></a>
+<a href="https://about.gitea.com/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Gitea-101B32?style=for-the-badge&logo=gitea&logoColor=64B5F6"/></a>
+<a href="https://www.docker.com/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Docker-101B32?style=for-the-badge&logo=docker&logoColor=64B5F6"/></a>
+<a href="https://www.postman.com/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Postman-101B32?style=for-the-badge&logo=postman&logoColor=E63946"/></a>
+<a href="https://swagger.io/docs/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Swagger-101B32?style=for-the-badge&logo=swagger&logoColor=64B5F6"/></a>
+<a href="https://ubuntu.com/tutorials" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Ubuntu-101B32?style=for-the-badge&logo=ubuntu&logoColor=E63946"/></a>
+<a href="https://www.kali.org/docs/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Kali_Linux-101B32?style=for-the-badge&logo=kalilinux&logoColor=64B5F6"/></a>
+<a href="https://learn.microsoft.com/en-us/windows/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Windows-101B32?style=for-the-badge&logo=windows11&logoColor=64B5F6"/></a>
+<a href="https://nginx.org/en/docs/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Nginx-101B32?style=for-the-badge&logo=nginx&logoColor=64B5F6"/></a>
+<a href="https://httpd.apache.org/docs/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Apache-101B32?style=for-the-badge&logo=apache&logoColor=E63946"/></a>
+<a href="https://www.netlify.com/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Netlify-101B32?style=for-the-badge&logo=netlify&logoColor=64B5F6"/></a>
+<a href="https://render.com/docs" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Render-101B32?style=for-the-badge&logo=render&logoColor=64B5F6"/></a>
+<a href="https://www.openstack.org/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/OpenStack-101B32?style=for-the-badge&logo=openstack&logoColor=E63946"/></a>
 
 </div>
 
@@ -265,9 +270,9 @@ Exploring emerging technologies, experimenting with ideas and continuously impro
 
 <div align="center">
 
-<a href="https://www.figma.com/"><img src="https://img.shields.io/badge/Figma-172944?style=for-the-badge&logo=figma&logoColor=FF8066"/></a>
-<a href="https://www.adobe.com/products/photoshop.html"><img src="https://img.shields.io/badge/Photoshop-172944?style=for-the-badge&logo=adobephotoshop&logoColor=55BFFF"/></a>
-<a href="https://www.adobe.com/products/illustrator.html"><img src="https://img.shields.io/badge/Illustrator-172944?style=for-the-badge&logo=adobeillustrator&logoColor=FFB85C"/></a>
+<a href="https://www.figma.com/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Figma-101B32?style=for-the-badge&logo=figma&logoColor=E63946"/></a>
+<a href="https://www.adobe.com/products/photoshop.html" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Photoshop-101B32?style=for-the-badge&logo=adobephotoshop&logoColor=64B5F6"/></a>
+<a href="https://www.adobe.com/products/illustrator.html" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Illustrator-101B32?style=for-the-badge&logo=adobeillustrator&logoColor=64B5F6"/></a>
 
 </div>
 
@@ -277,11 +282,11 @@ Exploring emerging technologies, experimenting with ideas and continuously impro
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101D35,50:702536,100:C49A4A&height=3" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050914,35:101B32,65:243B60,85:E63946,100:64B5F6&animation=fadeIn&height=3" width="100%"/>
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=23&duration=2500&pause=900&color=E5C477&center=true&vCenter=true&repeat=true&width=750&height=50&lines=03+%2F+GITHUB+STATISTICS;MY+CODING+JOURNEY;CONSISTENCY+IS+KEY"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=23&duration=2500&pause=900&color=64B5F6&center=true&vCenter=true&repeat=true&width=750&height=50&background=050914&lines=03+%2F+GITHUB+STATISTICS;MY+CODING+JOURNEY;CONSISTENCY+IS+KEY"/>
 
 </div>
 
@@ -289,9 +294,9 @@ Exploring emerging technologies, experimenting with ideas and continuously impro
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=1MALIAKBAR&show_icons=true&count_private=true&hide_border=true&bg_color=101D35&title_color=E5C477&icon_color=C49A4A&text_color=FFFFFF&ring_color=C49A4A"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=1MALIAKBAR&show_icons=true&count_private=true&hide_border=true&bg_color=050914&title_color=64B5F6&icon_color=64B5F6&text_color=FFFFFF&ring_color=64B5F6"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=1MALIAKBAR&layout=compact&langs_count=10&hide_border=true&bg_color=101D35&title_color=E5C477&text_color=FFFFFF"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=1MALIAKBAR&layout=compact&langs_count=10&hide_border=true&bg_color=050914&title_color=64B5F6&text_color=FFFFFF"/>
 
 </div> -->
 
@@ -299,7 +304,7 @@ Exploring emerging technologies, experimenting with ideas and continuously impro
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=1MALIAKBAR&hide_border=true&background=101D35&stroke=702536&ring=C49A4A&fire=E5C477&currStreakLabel=E5C477&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA" width="90%"/>
+<img src="https://streak-stats.demolab.com?user=1MALIAKBAR&hide_border=true&background=050914&stroke=E63946&ring=64B5F6&fire=64B5F6&currStreakLabel=64B5F6&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=7D8796" width="90%"/>
 
 </div>
 
@@ -307,9 +312,11 @@ Exploring emerging technologies, experimenting with ideas and continuously impro
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=1MALIAKBAR&bg_color=101D35&color=E5C477&line=C49A4A&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=1MALIAKBAR&bg_color=050914&color=DCEBFF&line=64B5F6&point=E63946&area=true&hide_border=true" width="100%"/>
 
 </div>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=13&duration=1700&pause=500&color=E63946&center=true&vCenter=true&repeat=true&width=800&height=30&background=050914&lines=EVERY+COMMIT+BUILDS+MOMENTUM;CONSISTENCY+CREATES+IMPACT;KEEP+SHIPPING" width="100%"/>
 
 <!-- ### 🐍 Contribution Snake
 
@@ -325,11 +332,11 @@ Exploring emerging technologies, experimenting with ideas and continuously impro
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101D35,50:702536,100:C49A4A&height=3" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050914,35:101B32,65:243B60,85:E63946,100:64B5F6&animation=fadeIn&height=3" width="100%"/>
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=23&duration=2500&pause=900&color=E5C477&center=true&vCenter=true&repeat=true&width=750&height=50&lines=04+%2F+FEATURED+PROJECTS;THINGS+I+HAVE+BUILT;IDEAS+INTO+APPLICATIONS"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=23&duration=2500&pause=900&color=64B5F6&center=true&vCenter=true&repeat=true&width=750&height=50&background=050914&lines=04+%2F+FEATURED+PROJECTS;THINGS+I+HAVE+BUILT;IDEAS+INTO+APPLICATIONS"/>
 
 </div>
 
@@ -337,9 +344,9 @@ Exploring emerging technologies, experimenting with ideas and continuously impro
 
 <div align="center">
 
-<a href="https://aliakbar-folio.netlify.app">
+<a href="https://aliakbar-folio.netlify.app" target="_blank" rel="noopener noreferrer">
 
-<img src="https://img.shields.io/badge/PERSONAL_PORTFOLIO-C49A4A?style=for-the-badge&logo=netlify&logoColor=101D35"/>
+<img src="https://img.shields.io/badge/PERSONAL_PORTFOLIO-64B5F6?style=for-the-badge&logo=netlify&logoColor=101B32"/>
 
 </a>
 
@@ -349,11 +356,13 @@ Exploring emerging technologies, experimenting with ideas and continuously impro
 
 <br/>
 
-<a href="https://github.com/1MALIAKBAR?tab=repositories">
+<a href="https://github.com/1MALIAKBAR?tab=repositories" target="_blank" rel="noopener noreferrer">
 
-<img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-182744?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-101B32?style=for-the-badge&logo=github&logoColor=DCEBFF"/>
 
 </a>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=13&duration=1700&pause=500&color=64B5F6&center=true&vCenter=true&repeat=true&width=800&height=30&background=050914&lines=IDEA+TO+INTERFACE;DESIGN+TO+DEPLOYMENT;BUILD+WHAT+IS+NEXT" width="100%"/>
 
 </div>
 
@@ -363,11 +372,11 @@ Exploring emerging technologies, experimenting with ideas and continuously impro
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101D35,50:702536,100:C49A4A&height=3" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050914,35:101B32,65:243B60,85:E63946,100:64B5F6&animation=fadeIn&height=3" width="100%"/>
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=23&duration=2500&pause=900&color=E5C477&center=true&vCenter=true&repeat=true&width=750&height=50&lines=05+%2F+CURRENT+FOCUS;ALWAYS+EVOLVING;NEVER+STOP+LEARNING"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=23&duration=2500&pause=900&color=64B5F6&center=true&vCenter=true&repeat=true&width=750&height=50&background=050914&lines=05+%2F+CURRENT+FOCUS;ALWAYS+EVOLVING;NEVER+STOP+LEARNING"/>
 
 </div>
 
@@ -403,17 +412,19 @@ Modern cross-platform mobile experiences.
 </tr>
 </table>
 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=13&duration=1700&pause=500&color=E63946&center=true&vCenter=true&repeat=true&width=800&height=30&background=050914&lines=LEARN+FAST;BUILD+SMART;EVOLVE+DAILY" width="100%"/>
+
 <!-- ====================================================== -->
 <!--                   CONNECT WITH ME                      -->
 <!-- ====================================================== -->
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101D35,50:702536,100:C49A4A&height=3" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050914,35:101B32,65:243B60,85:E63946,100:64B5F6&animation=fadeIn&height=3" width="100%"/>
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=23&duration=2500&pause=900&color=E5C477&center=true&vCenter=true&repeat=true&width=800&height=50&lines=06+%2F+LET'S+CONNECT;BUILD+SOMETHING+EXTRAORDINARY;GREAT+IDEAS+START+WITH+A+CONVERSATION"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=23&duration=2500&pause=900&color=64B5F6&center=true&vCenter=true&repeat=true&width=800&height=50&background=050914&lines=06+%2F+LET'S+CONNECT;BUILD+SOMETHING+EXTRAORDINARY;GREAT+IDEAS+START+WITH+A+CONVERSATION"/>
 
 <br/>
 
@@ -423,22 +434,22 @@ Modern cross-platform mobile experiences.
 
 <br/>
 
-<a href="https://aliakbar-folio.netlify.app">
-<img src="https://img.shields.io/badge/PORTFOLIO-C49A4A?style=for-the-badge&logo=netlify&logoColor=101D35"/>
+<a href="https://aliakbar-folio.netlify.app" target="_blank" rel="noopener noreferrer">
+<img src="https://img.shields.io/badge/PORTFOLIO-64B5F6?style=for-the-badge&logo=netlify&logoColor=101B32"/>
 </a>
-<a href="https://github.com/1MALIAKBAR">
-<img src="https://img.shields.io/badge/GITHUB-182744?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
+<a href="https://github.com/1MALIAKBAR" target="_blank" rel="noopener noreferrer">
+<img src="https://img.shields.io/badge/GITHUB-101B32?style=for-the-badge&logo=github&logoColor=DCEBFF"/>
 </a>
-<a href="https://www.youtube.com/@iaa.imaliakbar">
-<img src="https://img.shields.io/badge/YOUTUBE-8B1932?style=for-the-badge&logo=youtube&logoColor=FFFFFF"/>
+<a href="https://www.youtube.com/@iaa.imaliakbar" target="_blank" rel="noopener noreferrer">
+<img src="https://img.shields.io/badge/YOUTUBE-E63946?style=for-the-badge&logo=youtube&logoColor=050914"/>
 </a>
-<a href="mailto:imaliakbar.iaa@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-C49A4A?style=for-the-badge&logo=gmail&logoColor=101D35"/>
+<a href="mailto:imaliakbar.iaa@gmail.com" target="_blank" rel="noopener noreferrer">
+<img src="https://img.shields.io/badge/EMAIL-64B5F6?style=for-the-badge&logo=gmail&logoColor=101B32"/>
 </a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=16&duration=2500&pause=900&color=E5C477&center=true&vCenter=true&repeat=true&width=750&height=40&lines=THANK+YOU+FOR+VISITING+MY+PROFILE;KEEP+BUILDING.+KEEP+INNOVATING.;SEE+YOU+IN+THE+NEXT+PROJECT." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=16&duration=2500&pause=900&color=64B5F6&center=true&vCenter=true&repeat=true&width=750&height=40&background=050914&lines=THANK+YOU+FOR+VISITING+MY+PROFILE;KEEP+BUILDING.+KEEP+INNOVATING.;SEE+YOU+IN+THE+NEXT+PROJECT." />
 
 <br/><br/>
 
@@ -446,7 +457,7 @@ Modern cross-platform mobile experiences.
 
 <!-- ANIMATED FOOTER TRANSITION -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101D35,25:351D32,55:702536,80:8B1932,100:C49A4A&height=180&section=footer&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050914,20:101B32,42:243B60,62:101B32,82:E63946,100:64B5F6&height=180&section=footer&animation=fadeIn" width="100%"/>
 
 <div align="center">
 
