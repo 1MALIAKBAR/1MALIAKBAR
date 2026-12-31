@@ -1,24 +1,145 @@
-# 💫 About Me:
-I am Ali Akbar, an AI Developer and Full-Stack Developer with knowledge and hands-on experience in multiple programming languages, modern frameworks, databases, and development technologies.<br><br>Frontend Development: React.js, Angular, Next.js, Three.js, Anime.js, Alpine.js, Tailwind CSS, Bootstrap, Material UI, and Pico CSS.<br><br>Backend Development: PHP, Laravel, Node.js, Express.js, Python, Django, Flask, C#, and .NET Core.<br><br>Mobile App Development: Dart and Flutter.<br><br>Programming & Data Processing: Python, Pandas, JSON, REST APIs, MVC Architecture, and API-Based Development.<br><br>Databases & Database Management: MySQL, SQLite, MongoDB, RDBMS, Microsoft SQL Server, and PostgreSQL.<br><br>AI & Automation: AI Development, Prompt Engineering, AI-Powered Coding, AI Agent Creation, and Intelligent Workflow Automation.<br><br>Development Tools & Environments: Visual Studio 2026, Visual Studio Code (VS Code), Kali Linux, Ubuntu, and Windows.<br><br>Styling & UI Frameworks: Tailwind CSS, Bootstrap, Material UI, and Pico CSS.<br><br>Additional Technical Skills: Basic Networking, Advanced Microsoft Excel, Microsoft Word Documentation, Technical Documentation, and Software Development.<br><br>I am passionate about building modern, scalable, responsive, and intelligent applications. I continuously explore new technologies, improve my development skills, and leverage AI tools to enhance productivity, automate workflows, and develop innovative software solutions.<br><br>My goal is to combine full-stack development expertise with AI technologies to create efficient, user-friendly, and future-ready digital solutions.
+👨‍💻 Ali Akbar | AI Developer & Full-Stack Engineer
 
+<p align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=AI+Developer+%7C+Full-Stack+Engineer;Building+Intelligent+Digital+Experiences;Web+%7C+Mobile+%7C+AI+%7C+Automation;Turning+Ideas+Into+Scalable+Solutions" alt="Typing SVG" />
+</p>
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/imaliakbar.iaa) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Ali Akbar) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/imaliakbar.iaa) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/imaliakbar.iaa) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/imaliakbar.iaa) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/imaliakbar.iaa) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@Ali Akbar) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Ali Akbar) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:imaliakbar.iaa@gmail.com) 
+<p align="center">
+<a href="https://github.com/1MALIAKBAR">
+<img src="https://img.shields.io/badge/GitHub-1MALIAKBAR-181717?style=for-the-badge&logo=github" />
+</a>
+<img src="https://img.shields.io/badge/Role-AI%20%26%20Full--Stack%20Developer-2563EB?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Focus-Innovation%20%26%20Automation-8B5CF6?style=for-the-badge" />
+</p>
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![OpenStack](https://img.shields.io/badge/Openstack-%23f01742.svg?style=for-the-badge&logo=openstack&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Alpine.js](https://img.shields.io/badge/alpinejs-white.svg?style=for-the-badge&logo=alpinedotjs&logoColor=%238BC0D0) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Chakra](https://img.shields.io/badge/chakra-%234ED1C5.svg?style=for-the-badge&logo=chakraui&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Electron.js](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Dreamweaver](https://img.shields.io/badge/Adobe%20Dreamweaver-FF61F6.svg?style=for-the-badge&logo=Adobe%20Dreamweaver&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Gitea](https://img.shields.io/badge/Gitea-34495E?style=for-the-badge&logo=gitea&logoColor=5D9425) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![XFCE](https://img.shields.io/badge/XFCE-%232284F2.svg?style=for-the-badge&logo=xfce&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=1MALIAKBAR&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=1MALIAKBAR&theme=github_dark&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=1MALIAKBAR&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+💫 About Me
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=1MALIAKBAR&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+Hello! I'm Ali Akbar, an AI Developer and Full-Stack Developer passionate about engineering intelligent, scalable, and high-performance digital solutions.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=dark)
+I work across modern frontend ecosystems, backend architectures, mobile application development, database management, and AI-powered technologies.
 
----
-[![](https://komarev.com/ghpvc/?username=1MALIAKBAR&icon=9&color=0)](https://visitcount.itsvg.in)
+My technical interests include building interactive web applications, robust REST APIs, cross-platform mobile applications, intelligent AI agents, and automated development workflows.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+I enjoy combining creativity, engineering, and artificial intelligence to transform complex ideas into practical digital products.
+
+🎯 What I Do
+🤖 AI Development: Prompt Engineering, AI-Powered Applications, AI Coding, and AI Agent Creation.
+🌐 Frontend Engineering: Responsive interfaces, interactive experiences, and modern web applications.
+⚙️ Backend Engineering: Scalable server-side applications, REST APIs, and MVC architectures.
+📱 Mobile Development: Cross-platform applications using Flutter and Dart.
+🗄️ Database Engineering: Relational and NoSQL database design and management.
+🔄 Automation: AI-assisted workflows, intelligent tools, and development automation.
+🚀 My Development Philosophy
+Build with purpose. Engineer with precision. Innovate with AI.
+🧠 Technical Expertise
+🎨 Frontend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,angular,nextjs,js,ts,html,css,tailwind,bootstrap,materialui,threejs,vue,alpinejs" />
+</p>
+
+Additional Technologies: Anime.js, Pico CSS.
+
+⚙️ Backend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,python,django,flask,cs,dotnet,fastapi" />
+</p>
+
+📱 Mobile Application Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=dart,flutter" />
+</p>
+
+🗄️ Databases & Data Management
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite,postgres,firebase,supabase" />
+</p>
+
+Additional Technologies: Microsoft SQL Server, RDBMS, MariaDB.
+
+🤖 AI, Data Science & Automation
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,pytorch,sklearn" />
+</p>
+
+Prompt Engineering
+AI-Powered Coding
+AI Agent Development
+AI Workflow Automation
+Pandas & Data Processing
+JSON & REST API Integration
+🛠️ Development Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=vscode,visualstudio,git,github,postman,docker,linux,ubuntu,windows,bash,powershell" />
+</p>
+
+Additional Tools: Kali Linux, Visual Studio 2026, Swagger, Microsoft Office.
+
+🎨 UI/UX & Design
+
+<p>
+<img src="https://skillicons.dev/icons?i=figma,ps,ai,blender" />
+</p>
+
+🖥️ Architecture & Development Concepts
+MVC Architecture
+RESTful API Development
+API-Based Application Architecture
+Database Design & Management
+Responsive Web Development
+Cross-Platform Development
+Basic Networking
+🌐 Connect With Me
+
+<p align="center">
+<a href="https://discord.gg/imaliakbar.iaa"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
+<a href="https://instagram.com/imaliakbar.iaa"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<a href="https://linkedin.com/in/imaliakbar.iaa"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://reddit.com/user/imaliakbar.iaa"><img src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white" /></a>
+<a href="https://x.com/imaliakbar.iaa"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
+<a href="https://youtube.com/@Ali Akbar"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
+<a href="mailto:imaliakbar.iaa@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
+
+📊 GitHub Analytics
+
+<p align="center">
+<img width="49%" src="https://github-readme-stats.shion.dev/api?username=1MALIAKBAR&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" />
+<img width="49%" src="https://streak-stats.demolab.com/?user=1MALIAKBAR&theme=github-dark-blue&hide_border=true" />
+</p>
+
+<p align="center">
+<img width="55%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=1MALIAKBAR&theme=github_dark&hide_border=true&layout=compact&langs_count=10" />
+</p>
+
+🏆 GitHub Achievements
+
+<p align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=1MALIAKBAR&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=4" />
+</p>
+
+💡 Developer Mindset
+
+<p align="center">
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" />
+</p>
+
+👁️ Profile Visitors
+
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=1MALIAKBAR&label=PROFILE%20VIEWS&color=2563EB&style=for-the-badge" />
+</p>
+
+<p align="center">
+### ⚡ Thanks for visiting my GitHub profile!
+**Let's build something intelligent, innovative, and extraordinary.**
+</p>
+
+<p align="center">
+<sub>Designed with passion by Ali Akbar | AI & Full-Stack Development</sub>
+</p>
